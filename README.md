@@ -119,7 +119,21 @@ Tested workflows:
 
 ## 5. Screenshots / Demonstration
 
-> Add screenshots of your running application (Login/Register screen, Dashboard with Summary Cards, Transaction Table, and Monthly Budget Progress Bars) or a link to a short Loom/screen-recording demo before submitting.
+> <img width="1893" height="909" alt="Screenshot 2026-12-17 155859" src="https://github.com/user-attachments/assets/e8dcfd5e-02f5-4ab0-98a3-796a36947a16" />
+<img width="1152" height="367" alt="Screenshot 2026-12-17 155958" src="https://github.com/user-attachments/assets/462a31c1-8a8d-417b-8a4d-c5bf7d1f2e44" />
+<img width="895" height="340" alt="Screenshot 2026-12-17 160007" src="https://github.com/user-attachments/assets/4fe17995-a9fb-4e34-a05d-937407ce31f4" />
+<img width="1328" height="966" alt="Screenshot 2026-12-17 162016" src="https://github.com/user-attachments/assets/618bcf42-b714-4191-b1fc-2d37f537c341" />
+<img width="1055" height="317" alt="Screenshot 2026-12-17 162025" src="https://github.com/user-attachments/assets/ec0ff0ea-6de9-49a5-9fab-befa6fa63e4d" />
+<img width="910" height="402" alt="Screenshot 2026-12-17 164637" src="https://github.com/user-attachments/assets/637342ed-2e2a-4d4a-ae37-406c362e845f" />
+<img width="1205" height="892" alt="Screenshot 2026-12-17 165514" src="https://github.com/user-attachments/assets/569c4aa0-5000-405a-842b-f284686b77e5" />
+<img width="1022" height="316" alt="Screenshot 2026-12-17 165600" src="https://github.com/user-attachments/assets/b43bac79-5ead-4166-a93f-fc459f4c34ed" />
+<img width="1095" height="440" alt="Screenshot 2026-12-17 165654" src="https://github.com/user-attachments/assets/e3c34fc1-2e8b-4989-984c-a2c5f96a9d6b" />
+
+
+
+
+
+
 
 ---
 
